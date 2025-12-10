@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cutre Tower Defense - Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="left">
+    <div class="panel">
+      <div id="topbar" style="margin-bottom:10px;">
+        <div class="badge">Puntos: <span id="points">0</span></div>
+        <div class="badge">HP: <span id="hp">10</span></div>
+        <div class="badge">Pregunta: <span id="qindex">0</span></div>
+  <div class="badge">Siguiente enemigo: <span id="spawnTimer">--</span>s</div>
+  <div class="badge">Restantes: <span id="remaining">--</span></div>
+      </div>
+      <h1>Pregunta</h1>
+      <div id="question">Cargando preguntas...</div>
+      <div class="answers">
+        <button data-choice="A">A</button>
+        <button data-choice="B">B</button>
+        <button data-choice="C">C</button>
+        <button data-choice="D">D</button>
+      </div>
+      <div class="status" style="display:none;">
+        <div class="badge">Puntos: <span id="points-hidden">0</span></div>
+        <div class="badge">HP: <span id="hp-hidden">10</span></div>
+      </div>
+      <div class="controls">
+        <select id="towerType" title="Tipo de torre">
+          <option value="basic">Básica (100) - equilibrio</option>
+          <option value="fast">Rápida (150) - disparos rápidos</option>
+          <option value="sniper">Francotirador (200) - largo alcance</option>
+          <option value="cannon">Cañón (180) - daño en área</option>
+          <option value="slow">Lenta (170) - aplica slow</option>
+          <option value="laser">Láser (240) - mucho daño a corto tiempo</option>
+        </select>
+        <button id="buyTower">Comprar torre</button>
+        <button id="startBtn">Iniciar/Reset</button>
+      </div>
+      <footer class="note">Torre: círculo que dispara cada 1s. Enemigos: rectángulos.</footer>
+    </div>
+
+    <div class="panel">
+      <h1>Instrucciones</h1>
+      <ul>
+        <li>Responde la pregunta: +100 pts si aciertas.</li>
+        <li>Si fallas, aparece un enemigo extra.</li>
+        <li>Usa puntos para comprar torres (100 pts).</li>
+        <li>Cuando HP llega a 0, pierdes.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="canvasWrap">
+    <canvas id="gameCanvas" width="800" height="400"></canvas>
+  <div id="endOverlayContainer"></div>
+  </div>
+
+  <script src="game.js" defer></script>
+  <noscript>El juego requiere JavaScript para funcionar.</noscript>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<quiz>
+
+  <!-- RA1 -->
+  <question>
+    <text>¿Cuáles son las ventajas de un editor visual?</text>
+    <option correct="false">Mayor consumo de recursos del sistema</option>
+    <option correct="true">Rapidez en el diseño</option>
+    <option correct="false">Necesidad de aprender un lenguaje adicional</option>
+    <option correct="false">Generación automática de errores en el código</option>
+  </question>
+
+  <question>
+    <text>Errores comunes</text>
+    <option correct="false">Uso exclusivo de librerías externas</option>
+    <option correct="false">Aplicar estándares de accesibilidad</option>
+    <option correct="true">Abuso de etiquetas innecesarias</option>
+    <option correct="false">Separar estilos en hojas CSS</option>
+  </question>
+
+  <question>
+    <text>¿Cuál sería una ventaja de adaptar el código?</text>
+    <option correct="false">Mayor dificultad de mantenimiento</option>
+    <option correct="false">Incremento de redundancia</option>
+    <option correct="false">Menor compatibilidad con distintos navegadores</option>
+    <option correct="true">Código más limpio</option>
+  </question>
+
+  <question>
+    <text>¿Cuál no es una buena práctica?</text>
+    <option correct="false">Revisar y limpiar el código</option>
+    <option correct="false">Usar clases y estilos consistentes</option>
+    <option correct="true">Documentar los cambios realizados</option>
+    <option correct="false">Seguir guías de accesibilidad</option>
+  </question>
+
+  <question>
+    <text>¿Cuál no es un componente básico de la interfaz?</text>
+    <option correct="false">Label</option>
+    <option correct="false">textField</option>
+    <option correct="true">TexView</option>
+    <option correct="false">button</option>
+  </question>
+
+  <question>
+    <text>¿Cuáles son errores comunes?</text>
+    <option correct="false">Probar la funcionalidad en múltiples navegadores</option>
+    <option correct="false">Usar un diseño responsivo</option>
+    <option correct="false">Organizar los componentes con guías visuales</option>
+    <option correct="true">No asignar eventos correctamente</option>
+  </question>
+
+  <!-- RA2 -->
+  <question>
+    <text>¿Cuál es una propiedad básica del lenguaje XML?</text>
+    <option correct="false">Extensible: el usuario puede definir sus propias etiquetas</option>
+    <option correct="false">Autodescriptivo: las etiquetas explican el contenido</option>
+    <option correct="true">Estructurado: jerarquía de elementos padre e hijo</option>
+    <option correct="false">Legible: texto plano, editable con cualquier editor</option>
+  </question>
+
+  <question>
+    <text>¿Cuál es un contenedor común en Android?</text>
+    <option correct="false">LinearLayout – Ordena los elementos en fila o columna</option>
+    <option correct="false">RelativeLayout – Posiciona vistas unas respecto a otras</option>
+    <option correct="false">FrameLayout – Superpone vistas (una encima de otra)</option>
+    <option correct="true">ConstraintLayout – Define restricciones bidireccionales</option>
+  </question>
+
+  <question>
+    <text>¿Cuál no es una propiedad básica del lenguaje XML?</text>
+    <option correct="false">Extensible: el usuario puede definir sus propias etiquetas</option>
+    <option correct="false">Autodescriptivo: las etiquetas explican el contenido</option>
+    <option correct="false">Legible: texto plano, editable con cualquier editor</option>
+    <option correct="true">Compilado: requiere traducción previa para ejecutarse</option>
+  </question>
+
+  <question>
+    <text>¿Cuál es una regla sintáctica fundamental en XML?</text>
+    <option correct="false">Un único elemento raíz</option>
+    <option correct="false">Todas las etiquetas deben cerrarse</option>
+    <option correct="false">Los atributos pueden repetirse sin problema</option>
+    <option correct="true">Las etiquetas deben anidarse correctamente (LIFO)</option>
+  </question>
+
+  <question>
+    <text>¿Cuál es una característica de los elementos en XML?</text>
+    <option correct="false">Puede tener formato de apertura/cierre o vacío</option>
+    <option correct="false">No pueden solaparse etiquetas</option>
+    <option correct="false">Los nombres de etiquetas pueden contener espacios</option>
+    <option correct="true">Todas las etiquetas deben cerrarse (</Tag> o />)</option>
+  </question>
+
+  <question>
+    <text>¿Cuál describe un documento XML válido en Android?</text>
+    <option correct="false">Bien formado: cumple las reglas sintácticas XML</option>
+    <option correct="false">Android Studio no valida ninguno de los aspectos</option>
+    <option correct="false">Un documento válido puede ignorar las reglas de sintaxis</option>
+    <option correct="true">Válido: además de bien formado, usa atributos permitidos por Android</option>
+  </question>
+
+  <!-- RA3 -->
+  <question>
+    <text>¿Qué ventaja ofrece el desarrollo basado en componentes?</text>
+    <option correct="false">Mayor complejidad en el mantenimiento</option>
+    <option correct="false">Dificultad para reutilizar código</option>
+    <option correct="true">Reducción de tiempo y mejora en la calidad</option>
+    <option correct="false">Menor modularidad en las aplicaciones</option>
+  </question>
+
+  <question>
+    <text>¿Cuál es un ejemplo de componente visual en Android?</text>
+    <option correct="false">Controlador de base de datos</option>
+    <option correct="false">Servicio de localización</option>
+    <option correct="false">Adaptador de listas</option>
+    <option correct="true">Button</option>
+  </question>
+
+  <question>
+    <text>¿Cuál no es una característica de un componente?</text>
+    <option correct="false">Encapsulación</option>
+    <option correct="false">Interoperabilidad</option>
+    <option correct="true">Dependencia rígida y acoplamiento fuerte</option>
+    <option correct="false">Configurabilidad</option>
+  </question>
+
+  <question>
+    <text>¿Cuál es una técnica de persistencia?</text>
+    <option correct="true">SharedPreferences</option>
+    <option correct="false">Uso exclusivo de comentarios en el código</option>
+    <option correct="false">Ignorar el estado del componente</option>
+    <option correct="false">Eliminar atributos en tiempo de ejecución</option>
+  </question>
+
+  <question>
+    <text>¿Cuál es una herramienta de desarrollo en Android Studio?</text>
+    <option correct="true">Layout Inspector</option>
+    <option correct="false">Photoshop</option>
+    <option correct="false">Illustrator</option>
+    <option correct="false">Excel</option>
+  </question>
+
+  <question>
+    <text>¿Cuál describe un empaquetado de componentes?</text>
+    <option correct="false">Archivo de texto plano (.txt)</option>
+    <option correct="false">Documento PDF (.pdf)</option>
+    <option correct="true">Android Library (.aar)</option>
+    <option correct="false">Imagen PNG (.png)</option>
+  </question>
+
+  <!-- RA4 -->
+  <question>
+    <text>¿Qué aspectos se usan para evaluar la usabilidad?</text>
+    <option correct="false">La estética visual únicamente</option>
+    <option correct="false">El número de funciones disponibles</option>
+    <option correct="true">La eficacia, la eficiencia y la satisfacción del usuario</option>
+    <option correct="false">La cantidad de errores de programación</option>
+  </question>
+
+  <question>
+    <text>Principio de usabilidad de Nielsen</text>
+    <option correct="false">Ignorar la retroalimentación del sistema</option>
+    <option correct="true">Visibilidad del estado del sistema</option>
+    <option correct="false">Aumentar la complejidad de la interfaz</option>
+    <option correct="false">Uso de elementos innecesarios</option>
+  </question>
+
+  <question>
+    <text>Ventaja de los menús contextuales</text>
+    <option correct="false">Mostrar todas las funciones de la aplicación</option>
+    <option correct="true">Acceso rápido a acciones relevantes</option>
+    <option correct="false">Evitar que el usuario interactúe</option>
+    <option correct="false">Reducir la coherencia de la interfaz</option>
+  </question>
+
+  <question>
+    <text>Patrón de escaneo visual en páginas con mucho texto</text>
+    <option correct="false">Patrón en Z</option>
+    <option correct="false">Patrón circular</option>
+    <option correct="true">Patrón en F</option>
+    <option correct="false">Patrón diagonal</option>
+  </question>
+
+  <question>
+    <text>Buena práctica en mensajes de error</text>
+    <option correct="false">Culpar al usuario</option>
+    <option correct="true">Explicar la causa y sugerir soluciones</option>
+    <option correct="false">Usar códigos técnicos</option>
+    <option correct="false">Ocultar el problema</option>
+  </question>
+
+  <question>
+    <text>Beneficio de un diseño usable</text>
+    <option correct="false">Mayor complejidad en la navegación</option>
+    <option correct="true">Reduce errores y aumenta satisfacción</option>
+    <option correct="false">Dificulta la productividad</option>
+    <option correct="false">Genera confusión</option>
+  </question>
+
+</quiz>
